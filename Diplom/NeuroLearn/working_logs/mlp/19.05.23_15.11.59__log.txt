@@ -1,3 +1,0 @@
-
-Default
-19:05:23 15:11:59 : logStatus: Model loading

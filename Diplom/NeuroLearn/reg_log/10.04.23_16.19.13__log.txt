@@ -1,3 +1,0 @@
-
-Default
-10:04:23 16:19:13 : logStatus: Loading training sample...

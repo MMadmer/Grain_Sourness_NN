@@ -1,0 +1,97 @@
+{
+  "shape": {
+    "members": 5,
+    "features": 41,
+    "hidden": 24,
+    "embedding": 12
+  },
+  "report": {
+    "setups": [
+      {
+        "setup": "2023-01-27",
+        "grades": [
+          2.0,
+          4.0,
+          6.0,
+          8.0,
+          10.0
+        ],
+        "pours": 100,
+        "one_grade_error": 1.9572636,
+        "two_grade_error": 1.9671876,
+        "pour_number_error": 0.9156352,
+        "constant_error": 2.4
+      },
+      {
+        "setup": "2023-03-09",
+        "grades": [
+          2.0,
+          4.0
+        ],
+        "pours": 38,
+        "one_grade_error": 0.8633709,
+        "two_grade_error": 0.862901,
+        "pour_number_error": 0.7567711,
+        "constant_error": 1.0
+      },
+      {
+        "setup": "2023-03-21",
+        "grades": [
+          4.0,
+          6.0,
+          8.0,
+          10.0
+        ],
+        "pours": 87,
+        "one_grade_error": 1.87096,
+        "two_grade_error": 1.1939754,
+        "pour_number_error": 0.79761696,
+        "constant_error": 2.0
+      },
+      {
+        "setup": "2023-05-10",
+        "grades": [
+          0.0,
+          10.0
+        ],
+        "pours": 31,
+        "one_grade_error": 3.9537613,
+        "two_grade_error": 0.99375844,
+        "pour_number_error": 20.499998,
+        "constant_error": 5.0
+      },
+      {
+        "setup": "2023-05-12",
+        "grades": [
+          4.0,
+          6.0
+        ],
+        "pours": 60,
+        "one_grade_error": 1.0573889,
+        "two_grade_error": 1.0616416,
+        "pour_number_error": 0.99704564,
+        "constant_error": 1.0
+      },
+      {
+        "setup": "2023-05-16",
+        "grades": [
+          3.0,
+          6.0,
+          10.0
+        ],
+        "pours": 8,
+        "one_grade_error": 1.6095115,
+        "two_grade_error": 1.0842968,
+        "pour_number_error": 3.5333335,
+        "constant_error": 2.3333333
+      }
+    ],
+    "response": {
+      "changes": 12,
+      "correct": 9,
+      "sensitivity": 0.34079838,
+      "chance": 0.00009999,
+      "drift": 0.7017835
+    }
+  }
+}
